@@ -15,12 +15,16 @@ You can go to thingiverse and use any Eggbot design you like.
 
 ## Eggbot Elektronic Sheet Paper
 ![Eggbot Sheet](https://github.com/ididitmyway/grbl/blob/master/doc/CNCShield.png?raw=true)
+I use the DRV8824 Stepper driver -> Current Limit = VREF x 2.
+You have to calibrate your drivers, otherwise bad things can happen, trust me I tried! :-D
+You can Find anything you need to know here, but in short, you take the max Ampere value, that is printed on your Stepper, in my case 2A and 2.5A, and divide it in my case by 2. This Voltage have to be mesured from Potentiometer to ground, as you can see in the Picture VREF abouve.
+-> https://www.pololu.com/product/2133
 
 ## Eggbot Design Files at Thingiverse
 https://www.thingiverse.com/ben_3d/collections/eggbot
 
-## External Links (FYI)
-https://www.pololu.com/product/2133
+## Extra Links (FYI)
+
 https://blog.protoneer.co.nz/arduino-cnc-shield/#ExtraReading
 https://www.omc-stepperonline.com/nema-17-bipolar-59ncm-84oz-in-2a-42x48mm-4-wires-w-1m-cable-and-connector.html?search=17hs19-2004s1
 Build Your Own CNC Machine – By James Floyd Kelly and P. Hood-Daniel
