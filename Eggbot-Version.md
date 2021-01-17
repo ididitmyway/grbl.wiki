@@ -2,6 +2,10 @@
 Welcome to the Eggbot grbl wiki!
 
 As far as I know in the moment. It should very Easy. This Git is currently in Progress.
+This is a Fork and I will made changes. 
+You can Identify my changes with the comment //Ben
+
+You can get the latest Version of grbl currently here -> https://github.com/gnea/grbl
 
 # Me
 www.ididitmyway.de
