@@ -1,7 +1,10 @@
 # Hello
 Welcome to the Eggbot grbl wiki!
 
-As far as I know in the moment. It should very Easy.
+As far as I know in the moment. It should very Easy. This Git is currently in Progress.
+
+# Me
+www.ididitmyway.de
 
 ## Materials.
 I use an Arduino. 
