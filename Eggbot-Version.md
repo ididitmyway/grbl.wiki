@@ -23,6 +23,8 @@ I use the DRV8824 Stepper driver -> Current Limit = VREF x 2.
 You have to calibrate your drivers, otherwise bad things can happen, trust me I tried! :-D
 You can Find anything you need to know here, but in short, you take the max Ampere value, that is printed on your Stepper, in my case 2A and 2.5A, and divide it in my case by 2. This Voltage have to be mesured from Potentiometer to ground, as you can see in the Picture VREF abouve.
 -> https://www.pololu.com/product/2133
+A4988
+-> https://www.pololu.com/product/1182
 
 ## Eggbot Design Files at Thingiverse
 https://www.thingiverse.com/ben_3d/collections/eggbot
